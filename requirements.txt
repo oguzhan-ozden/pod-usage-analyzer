@@ -1,0 +1,9 @@
+# Pod Usage Analyzer - Python Dependencies
+# Bu script sadece standard Python kütüphanelerini kullanır
+# Harici dependency gerekmez
+
+# Gereksinimler:
+# - Python 3.6+
+# - kubectl (PATH'de bulunmalı)
+# - Kubernetes cluster erişimi
+# - metrics-server (opsiyonel, metrics için)
